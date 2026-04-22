@@ -15,21 +15,23 @@
 
 ### 1. 首页 / 房源推荐
 
-
+<img src="https://github.com/mucolee/redpy-UI/blob/main/assets/home.jpg?raw=true" style="zoom:50%;" />
 
 ### 2. 房源详情页
 
-
+<img src="https://github.com/mucolee/redpy-UI/blob/main/assets/create-house.jpg?raw=true" style="zoom:50%;" />
 
 ### 3. 预约看房 / 行程中心
 
-
+<img src="https://github.com/mucolee/redpy-UI/blob/main/assets/Mytrip.jpg?raw=true" style="zoom:50%;" />
 
 ### 4. 即时聊天
 
-
+<img src="https://github.com/mucolee/redpy-UI/blob/main/assets/messages.jpg?raw=true" style="zoom:80%;" />
 
 ### 5. 管理后台
+
+<img src="https://github.com/mucolee/redpy-UI/blob/main/assets/admindashboard.jpg?raw=true" style="zoom:50%;" />
 
 ------
 
@@ -96,19 +98,12 @@
 - MinIO（可选，可用本地存储替代）
 - Git
 
-### 2. 克隆项目
-
-```
-git clone https://github.com/mucolee/redpy-UI.git
-cd student-rental-platform
-```
-
-### 4. 前端部署
+### 2. 前端部署
 
 1. **克隆项目**
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/mucolee/redpy-UI.git
    cd redpy-UI
    ```
 
